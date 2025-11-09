@@ -172,8 +172,4 @@ MIT License - Free to use and modify
 2. Install dependencies: `pip install -r requirements.txt`
 3. Run: `python house_project.py`
 4. Enter house details and get predictions!
-
----
-
- Start your ML journey with this project.
-_GitHub.md…]()
+ 
